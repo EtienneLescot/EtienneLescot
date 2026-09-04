@@ -50,4 +50,4 @@ Official fork of the OpenScreen project, independently maintained.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/etienne-lescot-69402019/) · [GitHub](https://github.com/EtienneLescot)
+[LinkedIn](https://www.linkedin.com/in/etienne-lescot-69402019/) · [X](https://x.com/LescotEtienne) · [Sponsor](https://github.com/sponsors/EtienneLescot)
