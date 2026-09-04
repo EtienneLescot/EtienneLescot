@@ -6,6 +6,8 @@
 
 **Builder of agentic infrastructure**
 
+<a href="https://trendshift.io/developers/12646?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-12646" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/12646" alt="EtienneLescot | Trendshift" width="250" height="55"/></a>
+
 > 15+ years shipping SaaS, IoT, product platforms, and cloud infrastructure. Now focused on open-source AI tooling that agents and humans can both read, change, test, and operate.
 
 ---
