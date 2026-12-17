@@ -20,13 +20,13 @@ Git-native workflow development for n8n — full node schemas, typed workflows, 
 
 `n8n` `workflow-as-code` `agent tooling`
 
-### [OpenScreen · official spin-off](https://github.com/getopenscreen/openscreen) — · maintainer
+### [OpenScreen](https://github.com/getopenscreen/openscreen) — ★ 9.6k · creator
 
-Official fork of the OpenScreen project, independently maintained.
+Official continuation of the archived OpenScreen project, independently maintained.
 > "community-driven spin-off led by one of the core contributors"
 > — [@siddharthvaddem](https://github.com/siddharthvaddem), original OpenScreen maintainer
 
-### [OpenScreen](https://github.com/siddharthvaddem/openscreen) — ★ 38k · core contributor
+### [OpenScreen · archived](https://github.com/siddharthvaddem/openscreen) — ★ 38k · core contributor
 
 A free alternative to Screen Studio for product demos. Contributions spanning Electron, React, TypeScript, and PixiJS.
 
